@@ -1,0 +1,10 @@
+# Project Alpha
+## What is this?
+This is a project created by [me](https://github.com/StephenXie) as a personal hobby.  
+However, I have collaborated with many friends and used several apps in hackathons.
+## Apps
+- Todo
+- Formatter
+- Cryptic
+- GPA Calculator
+- PasteX
