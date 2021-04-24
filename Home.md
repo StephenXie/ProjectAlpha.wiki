@@ -4,7 +4,7 @@ This is a project built with Django and created by [me](https://github.com/Steph
 However, I have collaborated with many great friends and used several apps in hackathons.
 ## Apps
 - [Todo](https://github.com/QLSCO/ProjectAlpha/wiki/Todo)
-- Formatter
+- [Formatter](https://github.com/QLSCO/ProjectAlpha/wiki/Formatter)
 - Cryptic
 - GPA Calculator
 - PasteX
