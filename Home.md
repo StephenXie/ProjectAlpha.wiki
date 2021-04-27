@@ -6,5 +6,5 @@ However, I have collaborated with many great friends and used several apps in ha
 - [Todo](https://github.com/QLSCO/ProjectAlpha/wiki/Todo)
 - [Formatter](https://github.com/QLSCO/ProjectAlpha/wiki/Formatter)
 - [Cryptic](https://github.com/QLSCO/ProjectAlpha/wiki/Cryptic)
-- GPA Calculator
+- [GPA Calculator](https://github.com/QLSCO/ProjectAlpha/wiki/GPA-Calculator)
 - PasteX
